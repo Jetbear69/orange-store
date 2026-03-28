@@ -375,7 +375,7 @@ nav a.active {
 .hero-with-image {
     position: relative;
     height: 600px;
-    background: url('../img/iPhone 15 Pro Max.png') center/cover no-repeat;
+    background: url('./img/iPhone 15 Pro Max.png') center/cover no-repeat;
     display: flex;
     margin-bottom: 6rem;
 }
@@ -388,7 +388,6 @@ max-width: 500px;
 text-align: left;
 padding: 2rem;
 background: linear-gradient(90deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.3) 90%, transparent 100%);
-border-radius: 16px;
 }
 
 .hero-content-left h1 {
